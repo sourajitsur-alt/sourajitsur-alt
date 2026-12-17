@@ -1,18 +1,123 @@
-<h1 align="center">Hi 👋, I'm Sourajit sur</h1>
-<h3 align="center">Data Science student | Learning Machine Learning & Analytics</h3>
+# 👋 Hi, I'm Sourajit Sur
 
-- 🌱 I’m currently learning **machine learning**
+### 💻 Aspiring Data Scientist | Machine Learning & AI Enthusiast
 
-- 💬 Ask me about **Do you want it to look professional or friendly?**
-
-- 📫 How to reach me **sourajitsur@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sourajit sur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sourajit sur" height="30" width="40" /></a>
-<a href="https://instagram.com/iamsoura_27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iamsoura_27" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sourajit_27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sourajit_27" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sourajitsur-alt&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sourajitsur-alt&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🌱 Currently learning **Machine Learning, Artificial Intelligence & Data Science**
+- 🤖 Interested in building intelligent, data-driven applications.
+- 📊 Exploring data analysis, visualization and predictive modeling.
+- 💬 Ask me about Python, Data Science and Machine Learning.
+- 📫 Reach me at: **sourajitsur@gmail.com**
+- ⚡ Fun fact: I enjoy content creation and exploring new technologies!
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/sourajit" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://instagram.com/iamsoura_27" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.hackerrank.com/sourajit_27" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🛠️ Languages & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,react,mongodb,mysql,postgres,aws,bash,android,pytorch,opencv&perline=8" />
+</p>
+
+**Data Science & AI/ML:** Python • Pandas • Machine Learning • PyTorch • OpenCV • Data Visualization
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sourajitsur-alt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourajitsur-alt&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sourajitsur-alt&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sourajitsur-alt&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+</p>
+
+---
+
+## 📅 Contribution Calendar
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0e75b6/sourajitsur-alt" width="100%" alt="GitHub Contribution Calendar" />
+</p>
+
+---
+
+## 📌 Featured Projects
+
+<!-- Replace the repository names below with your actual best projects -->
+
+<p align="center">
+  <a href="https://github.com/sourajitsur-alt">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sourajitsur-alt&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/sourajitsur-alt">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sourajitsur-alt&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+---
+
+## 📦 Repository Overview
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-Repositories-blue?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Science-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Field-AI%20%26%20ML-green?style=for-the-badge" />
+</p>
+
+---
+
+## ☕ Support My Work
+
+<p>
+  <a href="https://www.buymeacoffee.com/sourajitsur">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Thanks for visiting my profile! ✨</b><br/>
+  <i>Keep Learning • Keep Building • Keep Growing 🚀</i>
+</p>
