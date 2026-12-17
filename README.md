@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sourajit Sur
+# 👋 Hi, Sourajit Sur
 
 ### 💻 Aspiring Data Scientist | Machine Learning & AI Enthusiast
 
