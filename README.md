@@ -1,123 +1,138 @@
-# 👋 Hi, Sourajit Sur
+<!-- ================= HEADER ================= -->
 
-### 💻 Aspiring Data Scientist | Machine Learning & AI Enthusiast
+<h1 align="center">⚡ Hey, I'm Sourajit Sur</h1>
+
+<h3 align="center">🤖 Aspiring Data Scientist | AI/ML Enthusiast | Python Developer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sourajitsur-alt&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence+%26+ML;Turning+Data+into+Insights;Building+with+Python+%26+OpenCV;Learning+Today%2C+Innovating+Tomorrow!" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sourajitsur-alt&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://komarev.com/ghpvc/?username=sourajitsur-alt&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ---
 
-## 🚀 About Me
+<!-- ================= ABOUT ================= -->
 
-- 🌱 Currently learning **Machine Learning, Artificial Intelligence & Data Science**
-- 🤖 Interested in building intelligent, data-driven applications.
-- 📊 Exploring data analysis, visualization and predictive modeling.
-- 💬 Ask me about Python, Data Science and Machine Learning.
-- 📫 Reach me at: **sourajitsur@gmail.com**
-- ⚡ Fun fact: I enjoy content creation and exploring new technologies!
+## 🧠 About Me
+
+```python
+class SourajitSur:
+    def __init__(self):
+        self.name = "Sourajit Sur"
+        self.role = "Aspiring Data Scientist"
+        self.learning = ["AI", "Machine Learning", "Deep Learning"]
+        self.interests = [
+            "Data Science",
+            "Computer Vision",
+            "Python Development"
+        ]
+        self.hobbies = ["Content Creation", "Exploring Technology"]
+        self.email = "sourajitsur@gmail.com"
+
+    def say_hello(self):
+        print("Welcome to my GitHub! Let's build something amazing.")
+
+me = SourajitSur()
+me.say_hello()
+```
+
+- 🌱 Currently exploring **Artificial Intelligence & Machine Learning**
+- 🔭 Building practical projects with **Python, OpenCV & NumPy**
+- 🎯 Goal: Turn real-world problems into intelligent solutions.
+- 💡 Interested in **Data Analysis, Computer Vision & AI**
+- 📫 Email: **sourajitsur@gmail.com**
+- ⚡ Beyond coding: **Content Creation & Creative Exploration**
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
-<p align="left">
-  <a href="https://linkedin.com/in/sourajit" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://instagram.com/iamsoura_27" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="https://instagram.com/iamsoura_27">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
-  <a href="https://www.hackerrank.com/sourajit_27" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  <a href="https://www.hackerrank.com/sourajit_27">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
   </a>
-</p>
-
----
-
-## 🛠️ Languages & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,react,mongodb,mysql,postgres,aws,bash,android,pytorch,opencv&perline=8" />
-</p>
-
-**Data Science & AI/ML:** Python • Pandas • Machine Learning • PyTorch • OpenCV • Data Visualization
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sourajitsur-alt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourajitsur-alt&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sourajitsur-alt&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sourajitsur-alt&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-</p>
-
----
-
-## 📅 Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/0e75b6/sourajitsur-alt" width="100%" alt="GitHub Contribution Calendar" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-<!-- Replace the repository names below with your actual best projects -->
-
-<p align="center">
-  <a href="https://github.com/sourajitsur-alt">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sourajitsur-alt&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/sourajitsur-alt">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sourajitsur-alt&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" />
+  <a href="mailto:sourajitsur@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 📦 Repository Overview
+## ⚙️ Tech Stack & Tools
+
+### 💻 Programming Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-Repositories-blue?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Focus-Data%20Science-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Field-AI%20%26%20ML-green?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js&theme=dark" />
+</p>
+
+### 🤖 AI, ML & Data Science
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=opencv,pytorch,mysql,mongodb,postgres&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</p>
+
+### 🌐 Web & Other Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,aws,bash,git,github,vscode&theme=dark" />
 </p>
 
 ---
 
-## ☕ Support My Work
+## 📊 GitHub Analytics
 
-<p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sourajitsur-alt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourajitsur-alt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=sourajitsur-alt&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=FF9900&currStreakLabel=00F7FF" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🎯 Current Focus
+
+```text
+[+] Learning Machine Learning
+[+] Exploring Computer Vision
+[+] Improving Python Skills
+[+] Building Real-World Projects
+[+] Strengthening Data Science Fundamentals
+```
+
+---
+
+## ☕ Support My Journey
+
+<p align="center">
   <a href="https://www.buymeacoffee.com/sourajitsur">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee" />
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee"/>
   </a>
 </p>
 
 ---
 
+<h3 align="center">⚡ Code. Learn. Build. Repeat. ⚡</h3>
+
 <p align="center">
-  <b>✨ Thanks for visiting my profile! ✨</b><br/>
-  <i>Keep Learning • Keep Building • Keep Growing 🚀</i>
+  <i>"The best way to predict the future is to create it."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer"/>
 </p>
